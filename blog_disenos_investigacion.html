@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Diseños de investigación: el mapa que guía la ciencia</title>
+  <style>
+    :root{--bg:#f7f8fb;--card:#ffffff;--accent:#2b6cb0;--muted:#6b7280;--glass: rgba(255,255,255,0.6)}
+    body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:linear-gradient(180deg,#eef2ff 0%,var(--bg) 60%); color:#0f172a}
+    header{background:var(--accent); color:#fff; padding:28px 20px}
+    .container{max-width:980px;margin:22px auto;padding:0 18px}
+    h1{margin:0;font-size:1.6rem}
+    p.lead{margin-top:8px;color:rgba(255,255,255,0.92);opacity:0.95}
+    nav{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+    a.btn{background:rgba(255,255,255,0.12);color:#fff;padding:8px 12px;border-radius:8px;text-decoration:none;font-size:0.9rem}
+    main{margin-top:18px}
+    section.card{background:var(--card);border-radius:12px;padding:18px;margin-bottom:16px;box-shadow:0 6px 18px rgba(11,15,30,0.06)}
+    .grid{display:grid;grid-template-columns:1fr 300px;gap:14px}
+    @media (max-width:880px){.grid{grid-template-columns:1fr}}
+    table{width:100%;border-collapse:collapse;margin-top:10px}
+    th,td{padding:8px;text-align:left;border-bottom:1px solid #eef2f6}
+    .muted{color:var(--muted);font-size:0.95rem}
+    footer{color:var(--muted);text-align:center;padding:20px 10px}
+    .resource-list{list-style:none;padding:0;margin:8px 0}
+    .resource-list li{margin:6px 0}
+    .tag{display:inline-block;background:#eef2ff;color:var(--accent);padding:6px 8px;border-radius:8px;font-weight:600;font-size:0.85rem}
+    .examples a{color:var(--accent);text-decoration:none}
+    .actions{display:flex;gap:8px;align-items:center;margin-top:12px}
+    .download{background:var(--accent);color:#fff;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+    .note{background:linear-gradient(90deg, #fff 0%, rgba(255,255,255,0.8) 100%);padding:10px;border-radius:8px;border:1px solid #f1f5f9}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1>Diseños de investigación: el mapa que guía la ciencia</h1>
+      <p class="lead">Guía práctica con definiciones, comparaciones, ejemplos reales y recursos para crear un blog académico sobre diseños cuantitativo, cualitativo y mixto.</p>
+      <nav>
+        <a class="btn" href="#intro">Introducción</a>
+        <a class="btn" href="#cuantitativo">Cuantitativo</a>
+        <a class="btn" href="#cualitativo">Cualitativo</a>
+        <a class="btn" href="#mixto">Mixto</a>
+        <a class="btn" href="#recursos">Recursos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section id="intro" class="card">
+      <h2>Introducción</h2>
+      <p class="muted">La elección del diseño de investigación es una decisión central que condiciona todas las demás etapas del estudio (muestra, técnicas, análisis y validez). Aquí se presenta una síntesis para estudiantes y profesionales que necesitan una guía práctica y lista para publicar en su blog académico.</p>
+      <p><strong>Importancia:</strong> Un diseño correcto mejora la validez interna y externa, orienta la selección de instrumentos y establece el tipo de análisis que se debe realizar.</p>
+    </section>
+
+    <div class="grid">
+      <div>
+        <section id="cuantitativo" class="card">
+          <h2>Diseño cuantitativo</h2>
+          <p class="muted">Basado en la medición numérica y el análisis estadístico para probar hipótesis y estimar relaciones entre variables.</p>
+
+          <h3>Características principales</h3>
+          <table>
+            <thead><tr><th>Aspecto</th><th>Descripción</th></tr></thead>
+            <tbody>
+              <tr><td>Enfoque</td><td>Deductivo — comprobación de hipótesis</td></tr>
+              <tr><td>Datos</td><td>Numéricos (medidas, puntuaciones, frecuencias)</td></tr>
+              <tr><td>Instrumentos</td><td>Cuestionarios, encuestas, pruebas estandarizadas</td></tr>
+              <tr><td>Análisis</td><td>Estadístico — descriptivo e inferencial</td></tr>
+            </tbody>
+          </table>
+
+          <h3>Ejemplo de aplicación</h3>
+          <div class="examples">
+            <p><strong>Estudio tipo:</strong> Ensayo controlado sobre el efecto de un programa de ejercicio en la presión arterial de adultos mayores.</p>
+            <p><strong>Instrumento:</strong> Cuestionarios estandarizados (SF-36), medidor de presión arterial, registro de adherencia.</p>
+            <p class="muted">Resultado esperado: diferencias en medias entre grupos (pruebas t, ANOVA) y estimación de tamaño del efecto.</p>
+          </div>
+
+          <h3>Video explicativo</h3>
+          <p><a href="https://www.youtube.com/watch?v=9V1oUMh4K2E" target="_blank">Investigación Cuantitativa explicada (YouTube)</a></p>
+        </section>
+
+        <section id="cualitativo" class="card">
+          <h2>Diseño cualitativo</h2>
+          <p class="muted">Orientado a comprender significados, experiencias y procesos desde la perspectiva de los participantes.</p>
+
+          <h3>Características principales</h3>
+          <table>
+            <thead><tr><th>Aspecto</th><th>Descripción</th></tr></thead>
+            <tbody>
+              <tr><td>Enfoque</td><td>Inductivo — interpretación y construcción de teoría</td></tr>
+              <tr><td>Datos</td><td>Textuales, visuales, narrativos</td></tr>
+              <tr><td>Instrumentos</td><td>Entrevistas, grupos focales, observación participante</td></tr>
+              <tr><td>Análisis</td><td>Codificación, análisis temático, teoría fundamentada</td></tr>
+            </tbody>
+          </table>
+
+          <h3>Ejemplo de aplicación</h3>
+          <p><strong>Estudio tipo:</strong> Fenomenología sobre experiencias de enfermeras durante la pandemia.</p>
+          <p><strong>Técnica:</strong> Entrevistas semiestructuradas, análisis temático manual o asistido por software (p. ej. NVivo, Atlas.ti).</p>
+
+          <h3>Video explicativo</h3>
+          <p><a href="https://www.youtube.com/watch?v=dKfE3Z5C2pE" target="_blank">¿Qué es la investigación cualitativa? (YouTube)</a></p>
+        </section>
+
+        <section id="mixto" class="card">
+          <h2>Diseño mixto</h2>
+          <p class="muted">Combina técnicas cuantitativas y cualitativas para ofrecer una comprensión más completa del fenómeno.</p>
+
+          <h3>Características principales</h3>
+          <table>
+            <thead><tr><th>Aspecto</th><th>Descripción</th></tr></thead>
+            <tbody>
+              <tr><td>Secuencia</td><td>Concurrente o secuencial (explicativo o exploratorio)</td></tr>
+              <tr><td>Datos</td><td>Numéricos y narrativos</td></tr>
+              <tr><td>Objetivo</td><td>Complementar resultados y enriquecer interpretación</td></tr>
+            </tbody>
+          </table>
+
+          <h3>Ejemplo de aplicación</h3>
+          <p><strong>Estudio tipo:</strong> Investigación secuencial explicativa sobre bienestar y rendimiento académico: encuesta cuantitativa seguida de entrevistas para explicar hallazgos.</p>
+
+          <h3>Video explicativo</h3>
+          <p><a href="https://www.youtube.com/watch?v=Z9h1kF8GR5o" target="_blank">Investigación de enfoque mixto (YouTube)</a></p>
+        </section>
+      </div>
+
+      <aside>
+        <section class="card">
+          <h3>Ejemplos recientes (bases de datos)</h3>
+          <ul class="resource-list">
+            <li><span class="tag">SciELO</span> — artículos empíricos en salud y educación (últimos 10 años).</li>
+            <li><span class="tag">RedALyC</span> — estudios cualitativos y mixtos en ciencias sociales.</li>
+            <li><span class="tag">Scopus</span> — búsquedas avanzadas para artículos indexados y revisados por pares.</li>
+          </ul>
+
+          <h4>Accesos rápidos</h4>
+          <ul class="resource-list">
+            <li><a href="https://www.scielo.org" target="_blank">SciELO</a></li>
+            <li><a href="https://www.redalyc.org" target="_blank">Redalyc</a></li>
+            <li><a href="https://www.scopus.com" target="_blank">Scopus</a></li>
+            <li><a href="https://www.ncbi.nlm.nih.gov/pubmed/" target="_blank">PubMed</a></li>
+          </ul>
+
+          <h4>Plataformas para crear tu blog</h4>
+          <ul class="resource-list">
+            <li><a href="https://es.wordpress.com" target="_blank">WordPress</a></li>
+            <li><a href="https://www.blogger.com" target="_blank">Blogger</a></li>
+            <li><a href="https://es.wix.com" target="_blank">Wix</a></li>
+          </ul>
+
+          <div class="note">
+            <strong>Nota:</strong> En la versión final del blog puedes reemplazar los ejemplos genéricos por artículos concretos (título, autores y enlace) obtenidos de búsquedas en las bases de datos durante los últimos 10 años.
+          </div>
+        </section>
+
+        <section class="card">
+          <h4>Técnicas e instrumentos (resumen rápido)</h4>
+          <ul class="resource-list">
+            <li><strong>Cuantitativo:</strong> cuestionarios estructurados, escalas tipo Likert, pruebas estandarizadas.</li>
+            <li><strong>Cualitativo:</strong> guías de entrevista, guías para grupos focales, notas de campo.</li>
+            <li><strong>Mixto:</strong> combinación de encuestas y entrevistas; registro de datos y transcripciones para análisis conjunto.</li>
+          </ul>
+
+          <h4>Consejos prácticos</h4>
+          <ul class="resource-list">
+            <li>Documenta protocolos y informa consentimiento informado.</li>
+            <li>Justifica la selección del diseño en el marco teórico.</li>
+            <li>Incluye anexos con instrumentos y matrices de análisis.</li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+
+    <section id="recursos" class="card">
+      <h2>Recursos adicionales y cómo publicar</h2>
+      <div class="actions">
+        <a class="download" style="background:#0ea5a4" href="#">Exportar a PDF</a>
+      </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Documento generado para uso académico. Gracias por su visita.</p>
+    </div>
+  </footer>
+</body>
+</html>
